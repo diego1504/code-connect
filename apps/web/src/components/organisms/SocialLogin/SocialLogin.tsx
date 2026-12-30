@@ -11,7 +11,7 @@ type SocialLoginProps = {
 
 export function SocialLogin({ dividerText, onGithubClick, onGmailClick }: SocialLoginProps) {
   return (
-    <div className="flex flex-col gap-2 lg:-mx-3.5">
+    <div className="flex flex-col gap-2">
       <Divider>{dividerText}</Divider>
       <div className="flex justify-center gap-6">
         <SocialButton icon={githubIcon} label="Github" onClick={onGithubClick} />

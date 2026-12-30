@@ -5,5 +5,5 @@ type HeadingProps = {
 }
 
 export function Heading({ children }: HeadingProps) {
-  return <h1 className="text-[2rem]/12 font-semibold text-light">{children}</h1>
+  return <h1 className="text-[1.625rem]/normal lg:text-[1.9375rem]/normal font-semibold text-light">{children}</h1>
 }

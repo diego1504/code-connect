@@ -12,4 +12,14 @@ describe('App', () => {
 
     expect(screen.getByRole('heading', { name: 'Login' })).toBeInTheDocument()
   })
+
+  it('mostra o cadastro em /cadastro', () => {
+    render(
+      <MemoryRouter initialEntries={['/cadastro']}>
+        <App />
+      </MemoryRouter>,
+    )
+
+    expect(screen.getByRole('heading', { name: 'Cadastro' })).toBeInTheDocument()
+  })
 })
