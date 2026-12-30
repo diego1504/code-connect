@@ -1,0 +1,27 @@
+{
+  "name": "code-connect",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": "^24.15.0 || >=26.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --stream -r run \"/^(dev|start:dev)$/\"",
+    "dev:web": "pnpm --filter web dev",
+    "dev:api": "pnpm --filter api start:dev",
+    "build": "pnpm -r run build",
+    "build:web": "pnpm --filter web build",
+    "build:api": "pnpm --filter api build",
+    "start:web": "pnpm --filter web preview",
+    "start:api": "pnpm --filter api start:prod",
+    "lint": "pnpm -r run lint",
+    "lint:web": "pnpm --filter web lint",
+    "lint:api": "pnpm --filter api lint",
+    "test": "pnpm -r run test",
+    "test:api": "pnpm --filter api test",
+    "test:e2e": "pnpm --filter api test:e2e",
+    "web": "pnpm --filter web",
+    "api": "pnpm --filter api"
+  }
+}
