@@ -28,7 +28,8 @@ pnpm dev
 | `pnpm build` | Compila os dois (`build:web`, `build:api`) |
 | `pnpm start:web` / `pnpm start:api` | Executa a versão compilada |
 | `pnpm lint` | Lint nos dois (`lint:web`, `lint:api`) |
-| `pnpm test` / `pnpm test:e2e` | Testes da API |
+| `pnpm test` | Testes unitários dos dois apps (componentes do web, unidades da API) |
+| `pnpm test:e2e` | Testes e2e da API |
 
 Para qualquer outro script ou para instalar dependências em um app:
 
